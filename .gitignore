@@ -1,0 +1,13 @@
+﻿__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+Final-Submission/
+Backup/
+*.pdf
+*.zip
+
+Documentation/IMLC-2026-Original-Question-Paper-Extracted.md
