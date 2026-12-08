@@ -1,23 +1,27 @@
 # IMLC 2026 — Complete Qualification Round Study Guide
 
-**Topics A–E | Explanations | Formulas | Worked Calculations | 14 Diagrams and Graphs**
+**Topics A–E | Explanations | Formulas | Worked Calculations | 14 Diagrams and Graphs | Interactive Streamlit Study Studio**
 
-Repository: [IMLC-2026 on GitHub](https://github.com/snehassneha4578-collab/IMLC-2026)
+<badge color="success">Study guide</badge>
+
+**🚀 Interactive Study Studio:** [Open the IMLC 2026 Streamlit App](ADD_YOUR_STREAMLIT_APP_URL_AFTER_DEPLOYMENT)
+
+**Repository:** [IMLC-2026 on GitHub](https://github.com/snehassneha4578-collab/IMLC-2026)
 
 ---
 
 # Contents
 
-1. Project Overview
-2. Problem A — Machine Learning Lifecycle
-3. Problem B — Greenhouse Decision Tree
-4. Problem C — Model Fitting and Regularization
-5. Problem D — Price of Drift
-6. Problem E — LLMs in Farming
-7. Complete Visual Gallery
-8. Project Structure
-9. Python Scripts and Graph Generation
-10. Study and Verification Notes
+1. [Project Overview](#1-project-overview)
+2. [Problem A — Machine Learning Lifecycle](#2-problem-a--machine-learning-lifecycle)
+3. [Problem B — Greenhouse Decision Tree](#3-problem-b--greenhouse-decision-tree)
+4. [Problem C — Model Fitting and Regularization](#4-problem-c--model-fitting-and-regularization)
+5. [Problem D — Price of Drift](#5-problem-d--price-of-drift)
+6. [Problem E — LLMs in Farming](#6-problem-e--llms-in-farming)
+7. [Complete Visual Gallery](#7-complete-visual-gallery)
+8. [Project Structure](#8-project-structure)
+9. [Python Scripts and Graph Generation](#9-python-scripts-and-graph-generation)
+10. [Study and Verification Notes](#10-study-and-verification-notes)
 
 ---
 
@@ -26,6 +30,7 @@ Repository: [IMLC-2026 on GitHub](https://github.com/snehassneha4578-collab/IMLC
 This repository contains organized study material for the five problems in the IMLC 2026 Qualification Round.
 
 Each problem includes:
+
 - Concept explanations.
 - Relevant definitions and observations.
 - Mathematical formulas.
@@ -33,6 +38,8 @@ Each problem includes:
 - Final results.
 - Diagrams and graphs placed alongside the relevant explanation.
 - Supporting Python scripts.
+
+The project also includes an interactive Streamlit study application for exploring the problems, formulas, calculations, visual gallery and knowledge checks.
 
 | Problem | Topic | Main concepts |
 |---|---|---|
@@ -451,7 +458,7 @@ Rearranging:
 Therefore:
 
 \[
-\boxed{t^*=\frac{r}{2\beta}}
+\boxed{t^\*=\frac{r}{2\beta}}
 \]
 
 ## 5.3 Verify that the stationary point is a minimum
@@ -481,7 +488,7 @@ Therefore, the stationary point is a minimum.
 Substitute:
 
 \[
-t^*=\frac{r}{2\beta}
+t^\*=\frac{r}{2\beta}
 \]
 
 into:
@@ -493,7 +500,7 @@ L(t)=-rt+\beta t^2
 Then:
 
 \[
-L(t^*)=-r\left(\frac{r}{2\beta}\right)
+L(t^\*)=-r\left(\frac{r}{2\beta}\right)
 +\beta\left(\frac{r}{2\beta}\right)^2
 \]
 
@@ -507,7 +514,7 @@ Simplifying:
 Therefore:
 
 \[
-\boxed{L(t^*)=-\frac{r^2}{4\beta}}
+\boxed{L(t^\*)=-\frac{r^2}{4\beta}}
 \]
 
 ## 5.5 Derive the guarantee condition
@@ -521,13 +528,13 @@ r\leq r_{\max}
 and the requirement is:
 
 \[
-t^*\leq T
+t^\*\leq T
 \]
 
 Using:
 
 \[
-t^*=\frac{r}{2\beta}
+t^\*=\frac{r}{2\beta}
 \]
 
 we obtain:
@@ -582,19 +589,19 @@ This is the required lower bound on the drift-penalty coefficient.
 
 ## 5.11 Important observations
 
-- Increasing \(r\) increases the optimal \(t^*\).
-- Increasing \(\beta\) decreases the optimal \(t^*\).
+- Increasing \(r\) increases the optimal \(t^\*\).
+- Increasing \(\beta\) decreases the optimal \(t^\*\).
 - Positive \(\beta\) makes the quadratic objective convex.
 - The guarantee condition provides a lower bound on \(\beta\).
 
 ## 5.12 Final results
 
 \[
-\boxed{t^*=\frac{r}{2\beta}}
+\boxed{t^\*=\frac{r}{2\beta}}
 \]
 
 \[
-\boxed{L(t^*)=-\frac{r^2}{4\beta}}
+\boxed{L(t^\*)=-\frac{r^2}{4\beta}}
 \]
 
 \[
@@ -698,6 +705,11 @@ LLMs can improve access to agricultural information, but they should act as deci
 IMLC-2026/
 │
 ├── README.md
+├── app.py
+├── requirements.txt
+│
+├── .streamlit/
+│   └── config.toml
 │
 ├── Calculations/
 │   │
@@ -765,6 +777,12 @@ Generate the combined visual gallery:
 python .\Calculations\build_all_visuals_gallery.py
 ```
 
+Run the interactive Streamlit study application locally:
+
+```powershell
+python -m streamlit run .\app.py
+```
+
 After generation, verify that the expected image files exist and are non-empty.
 
 ---
@@ -777,7 +795,7 @@ After generation, verify that the expected image files exist and are non-empty.
 - Understand the reasoning and prepare your own competition responses.
 - Follow the official submission rules and file requirements.
 
-Official submission information:
+**Official submission information:**
 
 https://imlco.org/en/submission
 
